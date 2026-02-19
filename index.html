@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drag & Drop File Uploader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Drag & Drop File Uploader</h1>
+
+    <div class="upload-box" id="dropArea">
+        <p>Drag & Drop Files Here</p>
+        <p>or</p>
+        <input type="file" id="fileInput" hidden>
+        <button onclick="document.getElementById('fileInput').click()">
+            Browse Files
+        </button>
+    </div>
+
+    <div id="previewContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.upload-box {
+    border: 2px dashed #007bff;
+    padding: 40px;
+    background: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-box.dragover {
+    background: #e3f2fd;
+}
+
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#previewContainer {
+    margin-top: 20px;
+}
+
+.preview-item {
+    margin: 10px 0;
+}
+
+.preview-item img {
+    max-width: 200px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .upload-box {
+        padding: 20px;
+    }
+}
